@@ -1,0 +1,14 @@
+.env
+.env.*
+dist/
+node_modules/
+workers.*.json
+workers.json
+.dev-shell/
+.agents/
+data/
+.DS_Store
+*_api_key*
+*.secret
+credentials.*
+*.pem
